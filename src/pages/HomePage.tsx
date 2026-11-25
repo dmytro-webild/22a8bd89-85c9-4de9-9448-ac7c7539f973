@@ -1,6 +1,7 @@
 import HeroBadgeCentered from "@/components/sections/hero/HeroBadgeCentered";
 import AboutCompareLists from "@/components/sections/about/AboutCompareLists";
 import FeaturesStackedGlass from "@/components/sections/features/FeaturesStackedGlass";
+import MenuSection from "@/components/sections/menu/MenuSection";
 import TestimonialLogoCarousel from "@/components/sections/testimonial/TestimonialLogoCarousel";
 import SocialProofWordmarkGrid from "@/components/sections/social-proof/SocialProofWordmarkGrid";
 import FaqCardGrid from "@/components/sections/faq/FaqCardGrid";
@@ -27,13 +28,13 @@ export default function HomePage() {
           badge={{
             label: "Open · Closes 2 PM",
             text: "Popular breakfast dishes & signature burgers in Greenbush",
-            href: "#services"
+            href: "#menu"
           }}
           title="The Red Fork in Greenbush, MI"
           description="Versatile restaurant serving popular breakfast dishes and signature burgers cooked fresh daily. Located at 3228 US-23 N, Greenbush, MI 48738."
           primaryButton={{
             text: "Explore our menu",
-            href: "#services"
+            href: "#menu"
           }}
           secondaryButton={{
             text: "Call (989) 739-7659",
@@ -105,23 +106,23 @@ export default function HomePage() {
               imageSrc: "https://img.b2bpic.net/free-photo/high-angle-delicious-breakfast-meal-assortment_23-2148833916.jpg",
               imageAlt: "High angle delicious breakfast meal assortment",
               button: {
-                text: "See breakfast options",
-                href: "#about"
+                text: "See full menu & prices",
+                href: "#menu"
               }
             },
             {
-              title: "Signature Burgers",
-              description: "Hearty signature craft burgers grilled to perfection, served with melted cheeses, crisp toppings, and golden sides.",
+              title: "Signature Burgers & Subs",
+              description: "Hearty signature craft burgers grilled to perfection, gourmet subs, and pub baskets served with golden sides.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3MP2bZRlt3mMwTKqKcYQId6yf3h/uploaded-1795628120735-x054wg63.jpg",
               imageAlt: "Signature burger and coffee selection",
               button: {
-                text: "Visit us",
-                href: "#contact"
+                text: "View burger options",
+                href: "#menu"
               }
             },
             {
               title: "Visit Us at 3228 US-23 N",
-              description: "Located at 3228 US-23 N, Greenbush, MI 48738. Open through 2:00 PM for breakfast and lunch. Call (989) 739-7659.",
+              description: "Located at 3228 US-23 N, Greenbush, MI 48738. Open daily through 2:00 PM for breakfast and lunch. Call (989) 739-7659.",
               imageSrc: "https://img.b2bpic.net/free-photo/rustic-deck-with-patio-furniture-vegetation_23-2150698464.jpg",
               imageAlt: "Rustic deck with patio furniture and vegetation",
               button: {
@@ -131,6 +132,10 @@ export default function HomePage() {
             }
           ]}
         />
+      </div>
+
+      <div id="menu" data-webild-section="MenuSection" data-webild-section-id="MenuSection-1" data-section="menu">
+        <MenuSection />
       </div>
 
       <div id="testimonial" data-webild-section="TestimonialLogoCarousel" data-webild-section-id="TestimonialLogoCarousel-1" data-section="testimonial">

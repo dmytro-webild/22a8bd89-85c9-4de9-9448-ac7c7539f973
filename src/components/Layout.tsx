@@ -12,11 +12,15 @@ export default function Layout() {
           logoIcon={Utensils}
           navItems={[
             {
+              name: "Full Menu",
+              href: "#menu"
+            },
+            {
               name: "Our Kitchen",
               href: "#about"
             },
             {
-              name: "Menu Highlights",
+              name: "Highlights",
               href: "#services"
             },
             {
@@ -47,12 +51,16 @@ export default function Layout() {
               title: "Explore",
               items: [
                 {
+                  label: "Full Menu & Prices",
+                  href: "#menu"
+                },
+                {
                   label: "Breakfast Favorites",
-                  href: "#services"
+                  href: "#menu"
                 },
                 {
                   label: "Signature Burgers",
-                  href: "#services"
+                  href: "#menu"
                 },
                 {
                   label: "Our Kitchen",
