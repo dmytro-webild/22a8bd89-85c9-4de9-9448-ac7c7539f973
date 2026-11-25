@@ -41,22 +41,22 @@ export default function Layout() {
         <FooterQuietColumns
           brand="The Red Fork"
           brandIcon={Utensils}
-          description="Artisanal comfort food crafted from fresh local ingredients. Open Wednesday through Sunday from 7:00 AM to 2:00 PM at 124 Main Street, Greenbush."
+          description="Versatile restaurant serving popular breakfast dishes and signature burgers. Open daily until 2:00 PM at 3228 US-23 N, Greenbush, MI 48738. Phone: (989) 739-7659."
           columns={[
             {
               title: "Explore",
               items: [
                 {
-                  label: "Scratch Kitchen",
+                  label: "Breakfast Favorites",
                   href: "#services"
                 },
                 {
-                  label: "Our Traditions",
-                  href: "#about"
+                  label: "Signature Burgers",
+                  href: "#services"
                 },
                 {
-                  label: "Farm Partners",
-                  href: "#logos"
+                  label: "Our Kitchen",
+                  href: "#about"
                 },
                 {
                   label: "Guest Reviews",
@@ -65,40 +65,40 @@ export default function Layout() {
               ]
             },
             {
-              title: "Visit",
+              title: "Visit Us",
               items: [
                 {
-                  label: "Hours & Location",
+                  label: "3228 US-23 N, Greenbush",
                   href: "#contact"
+                },
+                {
+                  label: "(989) 739-7659",
+                  href: "tel:9897397659"
+                },
+                {
+                  label: "Open · Closes 2:00 PM",
+                  href: "#faq"
                 },
                 {
                   label: "Common Questions",
                   href: "#faq"
-                },
-                {
-                  label: "Get in Touch",
-                  href: "#contact"
-                },
-                {
-                  label: "Privacy Policy",
-                  href: "#"
                 }
               ]
             },
             {
-              title: "Social",
+              title: "Connect",
               items: [
                 {
-                  label: "Instagram",
-                  href: "#"
+                  label: "Website (miredfork.com)",
+                  href: "https://miredfork.com"
                 },
                 {
-                  label: "Facebook",
-                  href: "#"
+                  label: "Farm Partners",
+                  href: "#logos"
                 },
                 {
-                  label: "Community",
-                  href: "#about"
+                  label: "Get in Touch",
+                  href: "#contact"
                 }
               ]
             }
