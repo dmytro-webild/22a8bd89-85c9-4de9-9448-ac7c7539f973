@@ -25,18 +25,18 @@ export default function HomePage() {
         <HeroBadgeCentered
           introDelay={1.4}
           badge={{
-            label: "Fresh",
-            text: "Scratch-made comfort food cooked daily",
+            label: "Open · Closes 2 PM",
+            text: "Popular breakfast dishes & signature burgers in Greenbush",
             href: "#services"
           }}
-          title="Fresh artisanal comfort food in Greenbush"
-          description="Artisanal comfort food cooked daily using local ingredients, served hot in a warm neighborhood setting."
+          title="The Red Fork in Greenbush, MI"
+          description="Versatile restaurant serving popular breakfast dishes and signature burgers cooked fresh daily. Located at 3228 US-23 N, Greenbush, MI 48738."
           primaryButton={{
             text: "Explore our menu",
             href: "#services"
           }}
           secondaryButton={{
-            text: "Visit our kitchen",
+            text: "Call (989) 739-7659",
             href: "#contact"
           }}
           images={[
@@ -71,61 +71,61 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutCompareLists" data-webild-section-id="AboutCompareLists-1" data-section="about">
         <AboutCompareLists
           tag="Our kitchen"
-          title="Every dish built from scratch."
-          titleMuted="How we bring comfort home."
+          title="Versatile restaurant in Greenbush."
+          titleMuted="Popular breakfast dishes & signature burgers."
           otherTitle="Standard diners"
           otherItems={[
-            "Pre-packaged frozen ingredients reheated fast",
-            "Artificial flavors and pre-made sauces",
-            "Rushed service and mass production",
-            "Outsourced baked goods and pastries",
-            "Generic menus without local ties"
+            "Pre-packaged frozen patties and artificial ingredients",
+            "Pre-made commercial sauces and generic seasonings",
+            "Rushed service with generic fast-food portion sizes",
+            "Limited breakfast choices and missing local flavor",
+            "Outdated locations without community focus"
           ]}
           brandName="Red Fork"
           brandIcon={Utensils}
           items={[
-            "Scratch-cooked meals prepared fresh every morning",
-            "Slow-simmered sauces and house marinades",
-            "Warm community setting at 124 Main Street",
-            "Pastries baked daily by chef Callum Turner",
-            "Produce sourced directly from nearby farms"
+            "Popular scratch-cooked breakfast dishes prepared fresh daily",
+            "Signature juicy craft burgers grilled to order",
+            "Convenient dining at 3228 US-23 N, Greenbush, MI 48738",
+            "Friendly neighborhood service — open daily until 2:00 PM",
+            "Order ahead or check wait times at (989) 739-7659"
           ]}
         />
       </div>
 
       <div id="services" data-webild-section="FeaturesStackedGlass" data-webild-section-id="FeaturesStackedGlass-1" data-section="services" data-scene>
         <FeaturesStackedGlass
-          tag="Our core values"
-          title="Scratch cooking"
-          titleMuted="from local farms."
+          tag="Menu & Highlights"
+          title="Popular breakfast dishes"
+          titleMuted="& signature burgers."
           items={[
             {
-              title: "Farm-to-table freshness",
-              description: "Fresh produce and pasture-raised eggs delivered straight from nearby regional farms every single morning.",
+              title: "Popular Breakfast Dishes",
+              description: "Scratch-cooked morning classics including brioche french toast, corned beef hash, loaded omelets, and farm-fresh egg platters.",
               imageSrc: "https://img.b2bpic.net/free-photo/high-angle-delicious-breakfast-meal-assortment_23-2148833916.jpg",
               imageAlt: "High angle delicious breakfast meal assortment",
               button: {
-                text: "Learn our story",
+                text: "See breakfast options",
                 href: "#about"
               }
             },
             {
-              title: "Made from scratch",
-              description: "Time-tested comfort food recipes prepared fresh in our kitchen daily, from brioche french toast to signature hash.",
+              title: "Signature Burgers",
+              description: "Hearty signature craft burgers grilled to perfection, served with melted cheeses, crisp toppings, and golden sides.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3MP2bZRlt3mMwTKqKcYQId6yf3h/uploaded-1795628120735-x054wg63.jpg",
-              imageAlt: "barista serving coffee at counter",
+              imageAlt: "Signature burger and coffee selection",
               button: {
                 text: "Visit us",
                 href: "#contact"
               }
             },
             {
-              title: "Warm community space",
-              description: "A cozy neighborhood dining atmosphere built for long breakfasts, hearty classic lunches, and friendly conversation.",
+              title: "Visit Us at 3228 US-23 N",
+              description: "Located at 3228 US-23 N, Greenbush, MI 48738. Open through 2:00 PM for breakfast and lunch. Call (989) 739-7659.",
               imageSrc: "https://img.b2bpic.net/free-photo/rustic-deck-with-patio-furniture-vegetation_23-2150698464.jpg",
               imageAlt: "Rustic deck with patio furniture and vegetation",
               button: {
-                text: "Get location",
+                text: "Get location info",
                 href: "#contact"
               }
             }
@@ -136,36 +136,36 @@ export default function HomePage() {
       <div id="testimonial" data-webild-section="TestimonialLogoCarousel" data-webild-section-id="TestimonialLogoCarousel-1" data-section="testimonial">
         <TestimonialLogoCarousel
           tag="Guest reviews"
-          title="Plates loved by"
-          titleMuted="our neighbors."
+          title="Loved by locals"
+          titleMuted="and US-23 travelers."
           secondaryButton={{
             text: "Visit us today",
             href: "#contact"
           }}
           testimonials={[
             {
-              quote: "The Signature Corned Beef Hash is unlike anything else in Greenbush. Crisp edges and perfectly poached eggs every single time.",
+              quote: "The signature burgers and breakfast hash at The Red Fork are hands down the best in Greenbush. Perfect stop right on US-23!",
               name: "Holly Morales",
               role: "Morning Regular",
               company: "Greenbush Local",
               icon: Utensils
             },
             {
-              quote: "Fluffy Brioche French Toast paired with house artisanal coffee. The warm rustic setting makes you want to linger all morning.",
+              quote: "Fluffy French Toast and signature burgers! The versatile menu has something fantastic for everyone in the family.",
               name: "Liam Sullivan",
               role: "Weekend Visitor",
-              company: "Breakfast Fan",
+              company: "Breakfast & Burger Fan",
               icon: Coffee
             },
             {
-              quote: "You can taste the scratch cooking in every bite of their Beer-Battered Fish & Chips. Real local ingredients and honest portion sizes.",
+              quote: "The signature burgers are juicy and cooked fresh. Super friendly team at 3228 US-23 N. We stop by every time we pass through.",
               name: "Leah Hughes",
               role: "Regular Guest",
               company: "Local Resident",
               icon: Heart
             },
             {
-              quote: "Fresh daily kitchen pastries and warm hospitality right on Main Street. The Red Fork is easily our family's favorite weekend spot.",
+              quote: "Great breakfast dishes, delicious coffee, and amazing burgers. They close at 2 PM, so make sure to get in early!",
               name: "Andre Foster",
               role: "Greenbush Resident",
               company: "Neighbor",
@@ -226,28 +226,28 @@ export default function HomePage() {
           titleMuted="Essential dining details."
           items={[
             {
-              title: "Where are you located?",
-              description: "Find us at 124 Main Street, Greenbush. Street parking is available nearby."
+              title: "Where is The Red Fork located?",
+              description: "We are located at 3228 US-23 N, Greenbush, MI 48738."
             },
             {
-              title: "Do you accept reservations?",
-              description: "We seat guests on a first-come, first-served basis. Stop by anytime during our opening hours."
+              title: "What are your opening hours?",
+              description: "We are open daily for breakfast and lunch until 2:00 PM."
             },
             {
-              title: "What are your hours of operation?",
-              description: "We are open Wednesday through Sunday from 7:00 AM to 2:00 PM for breakfast and lunch."
+              title: "What kind of food do you serve?",
+              description: "We are a versatile restaurant serving popular breakfast dishes and signature burgers prepared fresh daily."
             },
             {
-              title: "Do you offer vegetarian and vegan options?",
-              description: "Yes, we serve fresh plant-based options alongside our classic scratch-made breakfast and lunch plates."
+              title: "What is your phone number?",
+              description: "You can reach us directly at (989) 739-7659 or visit miredfork.com."
             },
             {
-              title: "Are gluten-free choices available?",
-              description: "Several menu items can be prepared gluten-free upon request. Please inform your server of any dietary preferences."
+              title: "Do you accept reservations or call-ahead orders?",
+              description: "We seat guests on a first-come, first-served basis. Call (989) 739-7659 for call-ahead or wait-time questions."
             },
             {
-              title: "How can guests contact the kitchen team?",
-              description: "You can reach us by email at hello@miredfork.com or speak directly with our counter team when visiting."
+              title: "Are dietary options available?",
+              description: "Yes, vegetarian options and custom breakfast & burger configurations are available upon request."
             }
           ]}
         />
@@ -255,26 +255,26 @@ export default function HomePage() {
 
       <div id="contact" data-webild-section="ContactFormGlassPhoto" data-webild-section-id="ContactFormGlassPhoto-1" data-section="contact">
         <ContactFormGlassPhoto
-          title="Get in touch,"
-          titleMuted="we would love to host you."
+          title="Visit us at 3228 US-23 N,"
+          titleMuted="or call (989) 739-7659."
           labels={{
             firstName: "First Name",
             lastName: "Last Name",
             email: "Email Address",
-            company: "Party Size",
-            message: "Questions or Requests"
+            company: "Phone or Party Size",
+            message: "Questions or Special Requests"
           }}
           placeholders={{
-            firstName: "Callum",
-            lastName: "Turner",
+            firstName: "Guest",
+            lastName: "Name",
             email: "hello@miredfork.com",
-            company: "Table of 4",
-            message: "Tell us about dietary needs or party plans."
+            company: "(989) 739-7659",
+            message: "Inquire about today's breakfast dishes, signature burgers, or wait times..."
           }}
           primaryButton={{
             text: "Send Message"
           }}
-          note="Open Wed to Sun from 7am to 2pm in Greenbush."
+          note="3228 US-23 N, Greenbush, MI 48738 • Phone: (989) 739-7659 • Open daily until 2:00 PM"
           successText="Thank you. We look forward to welcoming you to The Red Fork."
           imageSrc="https://img.b2bpic.net/free-photo/top-view-food-banquet_23-2149893498.jpg"
           imageAlt="Top view over food banquet"
